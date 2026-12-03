@@ -1,0 +1,367 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Pribadi | Azka Salsabila</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#B89A5A',
+                        secondary: '#E8D7B5'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-[#F7F5F0] text-[#252525]">
+
+    <nav class="bg-[#FCFBF8] shadow-md fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+            <a href="#home" class="text-2xl font-bold text-[#B89A5A]">
+                MyPortfolio<span class="text-[#252525]">.</span>
+            </a>
+
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#home" class="font-bold hover:text-primary transition">Home</a>
+                <a href="#about" class="font-bold hover:text-primary transition">Tentang</a>
+                <a href="#projects" class="font-bold hover:text-primary transition">Proyek</a>
+                <a href="#contact" class="font-bold hover:text-primary transition">Kontak</a>
+            </div>
+
+            <button id="menu-btn"
+                class="md:hidden text-2xl focus:outline-none focus:ring-2 focus:ring-primary rounded p-1"
+                aria-label="Buka menu">
+                ☰
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 bg-[#FCFBF8]">
+            <a href="#home" class="block py-2 font-bold hover:text-primary">Home</a>
+            <a href="#about" class="block py-2 font-bold hover:text-primary">Tentang</a>
+            <a href="#projects" class="block py-2 font-bold hover:text-primary">Proyek</a>
+            <a href="#contact" class="block py-2 font-bold hover:text-primary">Kontak</a>
+        </div>
+    </nav>
+
+
+    <section id="home"
+        class="min-h-screen flex items-center justify-center text-center text-white px-6
+        bg-gradient-to-br from-[#0B0F19] via-[#172235] to-[#0B0F19] pt-24">
+
+        <div class="max-w-3xl">
+
+            <div class="w-36 h-36 mx-auto rounded-full bg-gradient-to-br from-[#B89A5A] to-[#E8D7B5]
+                flex items-center justify-center text-5xl font-bold border-4 border-white/30 shadow-xl">
+                AS
+            </div>
+
+            <p class="text-[#E8D7B5] font-semibold mt-8 tracking-widest uppercase">
+                Halo, Selamat Datang!
+            </p>
+
+            <h1 class="text-4xl md:text-6xl font-bold mt-3 mb-5">
+                Saya Azka Salsabila
+            </h1>
+
+            <p class="text-lg md:text-xl text-[#D1D5DB] mb-8">
+                Information Systems Student | Front-End Developer | UI Designer
+            </p>
+
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+
+                <a href="#projects"
+                    class="bg-[#B89A5A] hover:bg-[#967A42] active:scale-95
+                    px-8 py-3 rounded-full font-semibold transition duration-300">
+                    Lihat Proyek
+                </a>
+
+                <a href="#contact"
+                    class="border border-[#E8D7B5] hover:bg-[#E8D7B5] hover:text-[#0B0F19]
+                    active:scale-95 px-8 py-3 rounded-full font-semibold transition duration-300">
+                    Hubungi Saya
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+
+    <section id="about" class="py-24 px-6 bg-[#F7F5F0]">
+        <div class="max-w-7xl mx-auto">
+
+            <div class="text-center mb-14">
+
+                <h2 class="text-3xl md:text-4xl font-bold">
+                    Tentang <span class="text-[#B89A5A]">Saya</span>
+                </h2>
+
+                <p class="text-[#77736B] mt-3">
+                    Mengenal lebih dekat tentang diri saya
+                </p>
+
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+
+                <div>
+                    <h3 class="text-2xl font-bold mb-5">
+                        Halo, saya Azka!
+                    </h3>
+
+                    <p class="text-[#625F58] leading-relaxed mb-5">
+                        Saya merupakan mahasiswa Sistem Informasi yang
+                        memiliki ketertarikan dalam bidang teknologi,
+                        pengembangan website, dan desain antarmuka.
+                    </p>
+
+                    <p class="text-[#625F58] leading-relaxed mb-5">
+                        Saya senang mempelajari hal-hal baru terutama
+                        mengenai HTML, CSS, JavaScript, serta teknologi
+                        pengembangan web lainnya.
+                    </p>
+                    
+                    <p class="text-[#625F58] leading-relaxed">
+                        Saya terus mengembangkan kemampuan dan pengalaman
+                        untuk menciptakan website yang menarik, responsif,
+                        dan mudah digunakan.
+                    </p>
+
+                </div>
+
+                <div>
+
+                    <h3 class="text-2xl font-bold mb-6">
+                        Skills & Technologies
+                    </h3>
+
+                    <div class="flex flex-wrap gap-3">
+
+                        <span class="bg-[#F1E8D6] text-[#80652F] px-5 py-3 rounded-lg font-semibold">HTML</span>
+                        <span class="bg-[#E4EAF0] text-[#344A62] px-5 py-3 rounded-lg font-semibold">CSS</span>
+                        <span class="bg-[#F5EBD1] text-[#80652F] px-5 py-3 rounded-lg font-semibold">JavaScript</span>
+                        <span class="bg-[#E4E9E5] text-[#456653] px-5 py-3 rounded-lg font-semibold">Tailwind CSS</span>
+                        <span class="bg-[#E4EAF0] text-[#344A62] px-5 py-3 rounded-lg font-semibold">React</span>
+                        <span class="bg-[#E5EDE5] text-[#466B4C] px-5 py-3 rounded-lg font-semibold">MySQL</span>
+                        <span class="bg-[#EEE8F1] text-[#69516F] px-5 py-3 rounded-lg font-semibold">UI Design</span>
+                        <span class="bg-[#E9E7E1] text-[#55534C] px-5 py-3 rounded-lg font-semibold">Git</span>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-24 px-6 bg-[#EEEAE1]">
+        <div class="max-w-7xl mx-auto">
+
+            <div class="text-center mb-14">
+
+                <h2 class="text-3xl md:text-4xl font-bold">
+                    Proyek <span class="text-[#B89A5A]">Saya</span>
+                </h2>
+
+                <p class="text-[#77736B] mt-3">
+                    Beberapa contoh proyek yang pernah saya kerjakan
+                </p>
+
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            
+                <div class="bg-[#FFFEFB] rounded-2xl shadow-md overflow-hidden
+                    hover:-translate-y-2 hover:shadow-xl transition duration-300">
+
+                    <div class="h-48 overflow-hidden">
+                        <img src="assets/portofolio.png"
+                        alt="Website Portofolio"
+                        class="w-full h-full object-cover">
+                    </div>
+
+                    <div class="p-6">
+
+                        <h3 class="text-xl font-bold mb-3">
+                            Website Portofolio
+                        </h3>
+
+                        <p class="text-[#625F58] leading-relaxed mb-5">
+                            Website pribadi yang menampilkan profil,
+                            kemampuan, dan hasil proyek menggunakan HTML
+                            dan Tailwind CSS.
+                        </p>
+
+                        <a href="#contact"
+                            class="inline-block bg-[#B89A5A] text-white px-5 py-2 rounded-lg
+                            hover:bg-[#967A42] focus:ring-4 focus:ring-[#E8D7B5] transition">
+                            Lihat Detail
+                        </a>
+
+                    </div>
+                </div>
+
+
+                <div class="bg-[#FFFEFB] rounded-2xl shadow-md overflow-hidden
+                    hover:-translate-y-2 hover:shadow-xl transition duration-300">
+
+                   <div class="h-48 overflow-hidden">
+                        <img src="assets/website e-commerse.webp"
+                        alt="Sistem Informasi"
+                        class="w-full h-full object-cover">
+                   </div>
+
+                    <div class="p-6">
+
+                        <h3 class="text-xl font-bold mb-3">
+                            Website E-Commerce
+                        </h3>
+
+                        <p class="text-[#625F58] leading-relaxed mb-5">
+                            Tampilan website penjualan online yang
+                            menyediakan informasi produk, harga,
+                            dan fitur pemesanan.
+                        </p>
+
+                        <a href="#contact"
+                            class="inline-block bg-[#B89A5A] text-white px-5 py-2 rounded-lg
+                            hover:bg-[#967A42] focus:ring-4 focus:ring-[#E8D7B5] transition">
+                            Lihat Detail
+                        </a>
+
+                    </div>
+                </div>
+
+
+                <div class="bg-[#FFFEFB] rounded-2xl shadow-md overflow-hidden
+                    hover:-translate-y-2 hover:shadow-xl transition duration-300">
+                    
+                    <div class="h-48 overflow-hidden">
+                    <img src="assets/sistem informasi.jpg"
+                         alt="Sistem Informasi"
+                         class="w-full h-full object-cover">
+                  </div>
+
+                    <div class="p-6">
+
+                        <h3 class="text-xl font-bold mb-3">
+                            Sistem Informasi
+                        </h3>
+
+                        <p class="text-[#625F58] leading-relaxed mb-5">
+                            Perancangan tampilan sistem informasi
+                            sederhana untuk membantu pengelolaan
+                            data secara lebih terstruktur.
+                        </p>
+
+                        <a href="#contact"
+                            class="inline-block bg-[#B89A5A] text-white px-5 py-2 rounded-lg
+                            hover:bg-[#967A42] focus:ring-4 focus:ring-[#E8D7B5] transition">
+                            Lihat Detail
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-[#0B0F19] text-white pt-16 pb-8 px-6">
+        <div class="max-w-5xl mx-auto">
+
+            <div class="flex flex-col md:flex-row justify-center items-center
+                gap-16 md:gap-24 mb-16 text-center">
+
+                <div class="w-full md:w-1/2">
+
+                    <h3 class="text-2xl md:text-3xl font-bold mb-8 text-[#E8D7B5]">
+                        Kontak Saya
+                    </h3>
+
+                    <p class="text-[#B8BDC7] text-lg md:text-2xl mb-5">
+                        Email: azkasalsabila23@gmail.com
+                    </p>
+
+                    <p class="text-[#B8BDC7] text-lg md:text-2xl mb-5">
+                        Lokasi: Indonesia, Yogyakarta
+                    </p>
+
+                    <p class="text-[#B8BDC7] text-lg md:text-2xl">
+                        Telepon: 0812-3456-7890
+                    </p>
+
+                </div>
+
+
+                <div class="w-full md:w-1/2">
+
+                    <h3 class="text-2xl md:text-3xl font-bold mb-8 text-[#E8D7B5]">
+                        Media Sosial
+                    </h3>
+
+                    <div class="flex flex-col items-center gap-5">
+
+                        <a href="https://instagram.com"
+                            target="_blank"
+                            class="bg-[#263449] hover:bg-[#B89A5A] w-24 py-5 rounded-xl
+                            text-xl transition duration-300">
+                            IG
+                        </a>
+
+                        <a href="https://github.com"
+                            target="_blank"
+                            class="bg-[#263449] hover:bg-[#B89A5A] w-24 py-5 rounded-xl
+                            text-xl transition duration-300">
+                            GH
+                        </a>
+
+                        <a href="https://linkedin.com"
+                            target="_blank"
+                            class="bg-[#263449] hover:bg-[#B89A5A] w-24 py-5 rounded-xl
+                            text-xl transition duration-300">
+                            IN
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="border-t border-[#30394A] pt-6 text-center text-[#9299A6]">
+
+                <p> 2026 Azka Salsabila. All Rights Reserved.</p>
+
+            </div>
+
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', function () {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+     
+        const menuLinks = mobileMenu.querySelectorAll('a');
+
+        menuLinks.forEach(function (link) {
+            link.addEventListener('click', function () {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+
+</body>
+</html>
